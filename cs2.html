@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swipe Safe – Digital Privacy for Gen Z</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+    .cta-buttons {
+      margin-top: 20px;
+    }
+    .cta-buttons a {
+      text-decoration: none;
+      background-color: #e67e22;
+      color: white;
+      padding: 12px 20px;
+      margin: 10px;
+      border-radius: 5px;
+      display: inline-block;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    .highlight {
+      background-color: #ecf0f1;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    footer {
+      background-color: #34495e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      color: #f39c12;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    /* --- Extra styles for tips form --- */
+    .form-box {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+    .form-box h3 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    label {
+      font-weight: bold;
+      margin-top: 10px;
+      display: block;
+      color: #444;
+    }
+    textarea, select, input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      resize: none;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      background: #e67e22;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #d35400;
+    }
+    .output {
+      margin-top: 25px;
+    }
+    .card {
+      background: #f9f9f9;
+      border-left: 5px solid #e67e22;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      animation: fadeIn 0.8s ease;
+    }
+    .card strong {
+      color: #e67e22;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Cyber Aware India</h1>
+    <p>Your Data, Your Rules. Don’t Be the Meme 😅</p>
+    <div class="cta-buttons">
+      <a href="https://forms.gle/pksQciEa18m9piEd7">Take the Privacy Quiz</a>
+      <a href="https://www.instagram.com/cyberawareindia.1845?igsh=MWlkcnA2aXd3b2pqcw==">Explore Tips & Memes</a>
+      <a href="file:///C:/Users/mt479/OneDrive/Documents/student_talks.html">See What Students Say</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="highlight">
+      <h2>About the Project</h2>
+      <p>Cyber Aware India is a student-led initiative to make digital privacy fun, relatable, and essential for Gen-Z. We’re on a mission to make digital privacy cool, clear, and click-worthy. From password fails to phishing traps, we decode it all—with memes, charts, and Hinglish hacks.</p>
+      <p><strong>Team members: Adarsh K, Sudarshan T & Adarsh P</strong></p>
+    </div>
+
+    <div class="highlight">
+      <h2>What You’ll Find Here</h2>
+      <ul>
+        <li><a href="C:\Users\mt479\OneDrive\Documents\cyberaware/a1.pptx" style="color: black; text-decoration: none;">📊 Survey Insights: What students really know (or don’t) about privacy</a></li>
+        <li><a href="file:///C:/Users/mt479/OneDrive/Documents/cyberaware/privacy_tips.html" style="color: black; text-decoration: none;">🔐 Privacy Tips: Meme-style do’s & dont's.</a></li>
+        <li><a href="C:\Users\mt479\OneDrive\Documents\cyberaware/a1.pptx" style="color: black; text-decoration: none;">📥 Downloadables: Presentation resource</a></li>
+        <li>📣 Join the Movement: Share your story or tip!</li>
+      </ul>
+
+      <!-- ✨ Tips & Story Form Section -->
+      <div class="form-box">
+        <h3>💡 Share Your Tips & Stories</h3>
+        <form id="storyForm">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+
+          <label for="category">Category</label>
+          <select id="category">
+            <option>Life Tip</option>
+            <option>Cybersecurity Tip</option>
+            <option>Funny Story</option>
+            <option>Motivational Story</option>
+          </select>
+
+          <label for="story">Your Story / Tip</label>
+          <textarea id="story" rows="4" placeholder="Write your best tip or story here..." required></textarea>
+
+          <button type="submit">✨ Share</button>
+        </form>
+        <div class="output" id="output"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Contact us for feedback, collabs, or meme submissions!</p>
+    <p>
+      <a href="https://www.instagram.com/cyberawareindia.1845?igsh=MWlkcnA2aXd3b2pqcw==">Instagram</a> |
+      <a href="#">Facebook</a> 
+      <p>Email : cyberawareindia1845@gmail.com</p>
+    </p>
+  </footer>
+
+  <!-- === JavaScript for Google Sheets Submission === -->
+  <script>
+    const form = document.getElementById('storyForm');
+    const output = document.getElementById('output');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById('name').value;
+      const category = document.getElementById('category').value;
+      const story = document.getElementById('story').value;
+
+      // Google Apps Script Web App URL
+      const url = "https://script.google.com/macros/s/AKfycbzN87au7dQ1qD-9vTkK5VHj3i8u1optelKofh6ZAaQbWkoSSghs7eHYS1iOTqf8r68/exec";
+
+      fetch(url, {
+        method: "POST",
+        body: JSON.stringify({ name, category, story }),
+        headers: { "Content-Type": "application/json" }
+      })
+      .then(res => res.text())
+      .then(data => {
+        const card = document.createElement('div');
+        card.classList.add('card');
+        card.innerHTML = `<strong>${name}</strong> shared a <em>${category}</em>: <p>${story}</p>`;
+        output.prepend(card);
+
+        form.reset();
+        alert("✅ Your story has been saved to Google Sheets!");
+      })
+      .catch(err => alert("❌ Error: " + err));
+    });
+  </script>
+
+</body>
+</html>
